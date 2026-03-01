@@ -1,0 +1,30 @@
+@UserApi_HostAddress = http://localhost:5000
+
+### GET all users
+GET {{UserApi_HostAddress}}/api/user
+Accept: application/json
+
+### POST create a new user
+POST {{UserApi_HostAddress}}/api/user
+Content-Type: application/json
+
+{
+  "name": "Jane Doe",
+  "email": "jane.doe@example.com"
+}
+
+### GET a single user
+GET {{UserApi_HostAddress}}/api/user/1
+Accept: application/json
+
+### PUT update a user
+PUT {{UserApi_HostAddress}}/api/user/1
+Content-Type: application/json
+
+{
+  "name": "Jane Smith",
+  "email": "jane.smith@example.com"
+}
+
+### DELETE a user
+DELETE {{UserApi_HostAddress}}/api/user/1
